@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    cursor: none;
+    background-color: black;
+
+}
+.cursor{
+    position: fixed
+;display: flex;
+justify-content: center;
+align-items: center;
+width: 20px;
+height: 20 px;
+background-color: violet;
+border-radius: 50%;
+color: white;
+font-size: 12px;
+font-family: sans-serif;
+pointer-events: none;
+z-index: 9999;
+white-space: nowrap;
+padding: 0px;
+
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img

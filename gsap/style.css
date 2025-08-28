@@ -1,0 +1,12 @@
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    border: 2px solid black;
+}
+.para{
+    font-size: 200px;
+    background-color: rgb(34, 0, 128);
+    height: 100px
+    wiedth: 100px  ;
+}

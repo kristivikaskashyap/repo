@@ -1,0 +1,24 @@
+.con{
+    color: bisque;
+}
+#bb{
+    background-color: rgb(149, 17, 198);
+    text-align: center ;
+    border: 50px solid;
+    border-color: rgb(255, 0, 106);
+    height: 150px;
+    width: 150px;
+   ;
+}
+#bb:hover{ background-color: rgb(77, 17, 198);
+    text-align: center ;
+    border: 50px solid;
+    border-color: rgb(0, 255, 26);
+    height: 150px;
+    width: 150px;
+
+}
+h2:hover{
+    text: blACK;
+
+}
